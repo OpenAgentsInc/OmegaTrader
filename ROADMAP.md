@@ -1,5 +1,13 @@
 # OmegaTrader roadmap
 
+> **ON HOLD (2026-08-09).** Direction changed: no separate trader app for
+> now, and we will **run Nautilus as a background engine** (driven by the
+> existing Omega app) rather than reimplement or harvest it into our own
+> crates. Trading lives inside Omega. See the private `money` repo
+> `2026-08-09-nautilus-as-engine.md`. This repo is parked, not deleted;
+> the content below is superseded.
+
+
 - Priority: **a live Hyperliquid integration in a native GPUI UI, as fast
   as possible.** Everything below is ordered to reach a usable Hyperliquid
   trading surface first; the agent/mandate layer that differentiates

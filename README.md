@@ -1,5 +1,13 @@
 # OmegaTrader
 
+> **ON HOLD (2026-08-09).** Direction changed: no separate trader app for
+> now, and we will **run Nautilus as a background engine** (driven by the
+> existing Omega app) rather than reimplement or harvest it into our own
+> crates. Trading lives inside Omega. See the private `money` repo
+> `2026-08-09-nautilus-as-engine.md`. This repo is parked, not deleted;
+> the content below is superseded.
+
+
 An open-source, AI-native trading application in Rust on GPUI. An agent
 desk that operates markets under explicit, user-approved mandates.
 
